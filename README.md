@@ -44,6 +44,7 @@ The solutions in this repository are primarily implemented in:
 | [0069-sqrtx](https://github.com/Om2O4/Leetcode-/tree/master/0069-sqrtx) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Om2O4/Leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1140-stone-game-ii](https://github.com/Om2O4/Leetcode-/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/Om2O4/Leetcode-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Om2O4/Leetcode-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1510-stone-game-iv](https://github.com/Om2O4/Leetcode-/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/Om2O4/Leetcode-/tree/master/1563-stone-game-v) |
@@ -134,6 +135,7 @@ The solutions in this repository are primarily implemented in:
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Om2O4/Leetcode-/tree/master/1201-ugly-number-iii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Om2O4/Leetcode-/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Om2O4/Leetcode-/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Two Pointers
@@ -392,12 +394,14 @@ The solutions in this repository are primarily implemented in:
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Om2O4/Leetcode-/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Om2O4/Leetcode-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Om2O4/Leetcode-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Binary Search
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Om2O4/Leetcode-/tree/master/0069-sqrtx) |
+| [1201-ugly-number-iii](https://github.com/Om2O4/Leetcode-/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Om2O4/Leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Om2O4/Leetcode-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Om2O4/Leetcode-/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -510,4 +514,20 @@ The solutions in this repository are primarily implemented in:
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Om2O4/Leetcode-/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Om2O4/Leetcode-/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Om2O4/Leetcode-/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Om2O4/Leetcode-/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Om2O4/Leetcode-/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
