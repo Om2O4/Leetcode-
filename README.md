@@ -112,6 +112,7 @@ The solutions in this repository are primarily implemented in:
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Om2O4/Leetcode-/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3407-substring-matching-pattern](https://github.com/Om2O4/Leetcode-/tree/master/3407-substring-matching-pattern) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Om2O4/Leetcode-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Om2O4/Leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Om2O4/Leetcode-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Om2O4/Leetcode-/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Backtracking
@@ -383,6 +384,7 @@ The solutions in this repository are primarily implemented in:
 | [0067-add-binary](https://github.com/Om2O4/Leetcode-/tree/master/0067-add-binary) |
 | [1929-concatenation-of-array](https://github.com/Om2O4/Leetcode-/tree/master/1929-concatenation-of-array) |
 | [3360-stone-removal-game](https://github.com/Om2O4/Leetcode-/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Om2O4/Leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Counting Sort
 |  |
 | ------- |
@@ -435,6 +437,7 @@ The solutions in this repository are primarily implemented in:
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Om2O4/Leetcode-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Om2O4/Leetcode-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Om2O4/Leetcode-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Om2O4/Leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Newton's Method
 |  |
 | ------- |
