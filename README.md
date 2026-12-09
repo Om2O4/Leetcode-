@@ -106,6 +106,7 @@ The solutions in this repository are primarily implemented in:
 | [1927-sum-game](https://github.com/Om2O4/Leetcode-/tree/master/1927-sum-game) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Om2O4/Leetcode-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Om2O4/Leetcode-/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2301-match-substring-after-replacement](https://github.com/Om2O4/Leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Om2O4/Leetcode-/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Om2O4/Leetcode-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Om2O4/Leetcode-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -212,6 +213,7 @@ The solutions in this repository are primarily implemented in:
 | [2097-valid-arrangement-of-pairs](https://github.com/Om2O4/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Om2O4/Leetcode-/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/Om2O4/Leetcode-/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Om2O4/Leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Om2O4/Leetcode-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Om2O4/Leetcode-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Om2O4/Leetcode-/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -323,6 +325,7 @@ The solutions in this repository are primarily implemented in:
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Om2O4/Leetcode-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Om2O4/Leetcode-/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Om2O4/Leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Om2O4/Leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Om2O4/Leetcode-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Om2O4/Leetcode-/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Om2O4/Leetcode-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -406,6 +409,7 @@ The solutions in this repository are primarily implemented in:
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Om2O4/Leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Om2O4/Leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [3407-substring-matching-pattern](https://github.com/Om2O4/Leetcode-/tree/master/3407-substring-matching-pattern) |
 ## Combinatorics
 |  |
